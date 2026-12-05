@@ -132,6 +132,10 @@ Click the speaker button above the picture in the desktop client, or switch on *
 
 WebSocket over TLS on port **8765**, with a self-signed certificate the phone keeps in its keystore. H.264 video and PCM audio go to the client, and JSON commands come back. The message formats, the handshake and the encoder settings are in [PROTOCOL.md](https://github.com/dpk404/remote-phone/blob/main/PROTOCOL.md).
 
+## Project decisions
+
+The fork's accepted product requirements are tracked in [docs/requirements.md](docs/requirements.md); architectural decisions and their consequences are tracked in [adr.md](adr.md).
+
 ## Known Limitations
 
 - **Lock screen and secure screens** (banking apps, DRM content) display as black. This is an Android security restriction on MediaProjection. You can still type your PIN from the keyboard.
